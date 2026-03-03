@@ -1,0 +1,29 @@
+# --- R / RStudio ---
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj.user
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Raw database exports (do NOT commit unless you are sure licensing permits redistribution) ---
+files/*
+!files/README.md
+!files/snowballing/README.md
+!files/.gitkeep
+!files/snowballing/.gitkeep
+
+# --- Human screening sheets (may contain bibliographic metadata) ---
+data/decisions/*.xlsx
+
+# --- Pipeline outputs (can be large; review before publishing) ---
+out/
+out/**
+
+# Keep folder placeholders
+!out/.gitkeep
+!data/decisions/.gitkeep
+!data/extraction/.gitkeep
